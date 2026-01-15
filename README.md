@@ -121,4 +121,4 @@ Removes a product permanently.
 
 ### Task 2.G: H2 Database Connection (The Final Step)
 **Goal:** Verify that the application is connected to a real H2 database and that data is saved in the `PRODUCTS` table.
-![img_5.png](img_5.png)
+![img_5.png](screenshots/img_5.png)
