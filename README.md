@@ -38,7 +38,7 @@ Creates a new product by providing a name. The ID is auto-generated.
     }
     ```
 **Screenshot:**
-![img.png](img.png)
+![img.png](/screenshots/img.png)
 
 ---
 
@@ -50,7 +50,7 @@ Retrieves a specific product using its unique ID.
 * **Response (200 OK):** Returns the product details.
 
 **Screenshot:**
-![img_1.png](img_1.png)
+![img_1.png](/screenshots/img_1.png)
 
 ---
 
@@ -66,7 +66,7 @@ If a user tries to find a product that does not exist, the API returns a custom 
     ```
 
 **Screenshot:**
-![img_2.png](img_2.png)
+![img_2.png](screenshots/img_2.png)
 
 ---
 
@@ -84,7 +84,7 @@ Updates the name of an existing product.
 * **Response (200 OK):** The product name is updated in the database.
 
 **Screenshot:**
-![img_3.png](img_3.png)
+![img_3.png](screenshots/img_3.png)
 
 ---
 
@@ -113,7 +113,7 @@ Removes a product permanently.
 * **Response (204 No Content):** Product is successfully removed.
 
 **Screenshot:**
-![img_4.png](img_4.png)
+![img_4.png](screenshots/img_4.png)
 
 ---
 
